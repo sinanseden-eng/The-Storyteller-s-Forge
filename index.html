@@ -1,323 +1,47 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Storyteller's Forge - Grammar Prep</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:ital,wght@0,300;0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'mystic-dark': '#1a1025',
-                        'mystic-purple': '#2d1b4e',
-                        'royal-gold': '#d4af37',
-                        'parchment': '#fdfbf7',
-                        'ink': '#2c3e50',
-                        'correct': '#2d4e3e',
-                        'wrong': '#8b0000'
-                    },
-                    fontFamily: {
-                        'fantasy': ['Cinzel', 'serif'],
-                        'body': ['Lato', 'sans-serif'],
-                        'narrative': ['Playfair Display', 'serif']
-                    },
-                    boxShadow: {
-                        'paper': '2px 2px 10px rgba(0,0,0,0.1)'
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        body {
-            background-color: #e5e7eb;
-        }
-        .parchment-texture {
-            background-color: #fdfbf7;
-            background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23d4af37' fill-opacity='0.05' fill-rule='evenodd'%3E%3Cpath d='M0 38.59l2.83-2.83 1.41 1.41L1.41 40H0v-1.41zM0 1.4l2.83 2.83 1.41-1.41L1.41 0H0v1.41zM38.59 40l-2.83-2.83 1.41-1.41L40 38.59V40h-1.41zM40 1.41l-2.83 2.83-1.41-1.41L38.59 0H40v1.41zM20 18.6l2.83-2.83 1.41 1.41L21.41 20l2.83 2.83-1.41 1.41L20 21.41l-2.83 2.83-1.41-1.41L18.59 20l-2.83-2.83 1.41-1.41L20 18.59z'/%3E%3C/g%3E%3C/svg%3E");
-        }
-        .writing-line {
-            border-bottom: 2px dashed #cbd5e1;
-            padding-bottom: 2px;
-            display: inline-block;
-            min-width: 100px;
-        }
-        @media print {
-            body { background: white; }
-            .print-hide { display: none; }
-            .shadow-xl { box-shadow: none; }
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142d40">
+  <title>The Storyteller's Forge | Narrative Tenses</title>
+  <link rel="stylesheet" href="forge.css">
+  <script src="exercises.js" defer></script>
+  <script src="forge.js" defer></script>
+  <script src="print.js" defer></script>
 </head>
-<body class="min-h-screen p-4 md:p-8 font-body text-gray-800">
-
-    <div class="max-w-4xl mx-auto parchment-texture rounded-xl shadow-xl overflow-hidden border border-gray-300">
-        
-        <!-- Header -->
-        <header class="bg-mystic-purple text-parchment p-6 flex justify-between items-center border-b-4 border-royal-gold">
-            <div>
-                <h1 class="text-3xl font-fantasy text-royal-gold">The Storyteller's Forge</h1>
-                <p class="text-sm opacity-80 italic">Training for "A Folk Tale with a Twist"</p>
-            </div>
-            <div class="text-right hidden md:block">
-                <div class="text-xs uppercase tracking-widest text-royal-gold">Recruit Name:</div>
-                <div class="w-48 border-b border-parchment h-6"></div>
-            </div>
-        </header>
-
-        <div class="p-8 space-y-10">
-
-            <!-- PART 1: TENSE IDENTIFICATION -->
-            <section>
-                <div class="flex items-center gap-3 mb-4">
-                    <div class="w-8 h-8 rounded bg-gray-200 text-mystic-purple flex items-center justify-center font-bold">1</div>
-                    <h2 class="text-xl font-bold text-mystic-purple uppercase tracking-wide">Identify the Timeline</h2>
-                </div>
-                <p class="text-sm mb-4 text-gray-600">Match the sentences to their meaning. Write A, B, or C in the boxes.</p>
-                
-                <div class="space-y-6">
-                    
-                    <!-- Scenario 1 -->
-                    <div class="bg-white p-4 rounded-lg border border-gray-200 grid grid-cols-1 md:grid-cols-2 gap-4">
-                        <div class="space-y-2">
-                            <h3 class="text-sm font-bold text-gray-400 uppercase">Scenario 1: The Wolf</h3>
-                            <div class="p-2 bg-gray-50 rounded border border-gray-200 font-narrative text-md">
-                                <span class="font-bold text-pink-700">A.</span> I <span class="font-bold">knocked</span> loudly on the straw door. Then, I waited for an answer.
-                            </div>
-                            <div class="p-2 bg-gray-50 rounded border border-gray-200 font-narrative text-md">
-                                <span class="font-bold text-cyan-700">B.</span> The wind was blowing and I <span class="font-bold">was knocking</span> on the door. Suddenly, the pig screamed inside.
-                            </div>
-                            <div class="p-2 bg-gray-50 rounded border border-gray-200 font-narrative text-md">
-                                <span class="font-bold text-amber-600">C.</span> I <span class="font-bold">had knocked</span> three times before he answered. My knuckles were already sore.
-                            </div>
-                        </div>
-                        <div class="space-y-2 flex flex-col justify-center">
-                            <div class="flex items-center gap-2"><div class="w-8 h-8 border border-gray-300 rounded bg-gray-50"></div> <span class="text-sm">Main Action (Plot)</span></div>
-                            <div class="flex items-center gap-2"><div class="w-8 h-8 border border-gray-300 rounded bg-gray-50"></div> <span class="text-sm">Background (Setting Scene)</span></div>
-                            <div class="flex items-center gap-2"><div class="w-8 h-8 border border-gray-300 rounded bg-gray-50"></div> <span class="text-sm">Backstory (Happened Earlier)</span></div>
-                        </div>
-                    </div>
-
-                    <!-- Scenario 2 -->
-                    <div class="bg-white p-4 rounded-lg border border-gray-200 grid grid-cols-1 md:grid-cols-2 gap-4">
-                        <div class="space-y-2">
-                            <h3 class="text-sm font-bold text-gray-400 uppercase">Scenario 2: Cinderella</h3>
-                            <div class="p-2 bg-gray-50 rounded border border-gray-200 font-narrative text-md">
-                                <span class="font-bold text-pink-700">A.</span> She <span class="font-bold">scrubbed</span> the floor until it sparkled. Then, she started cleaning the windows.
-                            </div>
-                            <div class="p-2 bg-gray-50 rounded border border-gray-200 font-narrative text-md">
-                                <span class="font-bold text-cyan-700">B.</span> She <span class="font-bold">was scrubbing</span> the floor when the door flew open. Soap suds went everywhere!
-                            </div>
-                            <div class="p-2 bg-gray-50 rounded border border-gray-200 font-narrative text-md">
-                                <span class="font-bold text-amber-600">C.</span> She <span class="font-bold">had scrubbed</span> the entire floor before her stepmother woke up. She was exhausted but proud.
-                            </div>
-                        </div>
-                        <div class="space-y-2 flex flex-col justify-center">
-                            <div class="flex items-center gap-2"><div class="w-8 h-8 border border-gray-300 rounded bg-gray-50"></div> <span class="text-sm">Main Action (Plot)</span></div>
-                            <div class="flex items-center gap-2"><div class="w-8 h-8 border border-gray-300 rounded bg-gray-50"></div> <span class="text-sm">Background (Setting Scene)</span></div>
-                            <div class="flex items-center gap-2"><div class="w-8 h-8 border border-gray-300 rounded bg-gray-50"></div> <span class="text-sm">Backstory (Happened Earlier)</span></div>
-                        </div>
-                    </div>
-
-                    <!-- Scenario 3 -->
-                    <div class="bg-white p-4 rounded-lg border border-gray-200 grid grid-cols-1 md:grid-cols-2 gap-4">
-                        <div class="space-y-2">
-                            <h3 class="text-sm font-bold text-gray-400 uppercase">Scenario 3: Aladdin</h3>
-                            <div class="p-2 bg-gray-50 rounded border border-gray-200 font-narrative text-md">
-                                <span class="font-bold text-pink-700">A.</span> He <span class="font-bold">rubbed</span> the side of the lamp. A moment later, a blue genie floated out.
-                            </div>
-                            <div class="p-2 bg-gray-50 rounded border border-gray-200 font-narrative text-md">
-                                <span class="font-bold text-cyan-700">B.</span> He <span class="font-bold">was rubbing</span> the lamp when the cave began to shake. Rocks started falling around him.
-                            </div>
-                            <div class="p-2 bg-gray-50 rounded border border-gray-200 font-narrative text-md">
-                                <span class="font-bold text-amber-600">C.</span> He <span class="font-bold">had rubbed</span> the lamp to clean it before he saw the writing. It looked much shinier now.
-                            </div>
-                        </div>
-                        <div class="space-y-2 flex flex-col justify-center">
-                            <div class="flex items-center gap-2"><div class="w-8 h-8 border border-gray-300 rounded bg-gray-50"></div> <span class="text-sm">Main Action (Plot)</span></div>
-                            <div class="flex items-center gap-2"><div class="w-8 h-8 border border-gray-300 rounded bg-gray-50"></div> <span class="text-sm">Background (Setting Scene)</span></div>
-                            <div class="flex items-center gap-2"><div class="w-8 h-8 border border-gray-300 rounded bg-gray-50"></div> <span class="text-sm">Backstory (Happened Earlier)</span></div>
-                        </div>
-                    </div>
-
-                </div>
-            </section>
-
-            <!-- PART 2: THE VILLAIN'S ALIBI (Grammar in Context) -->
-            <section>
-                <div class="flex items-center gap-3 mb-4">
-                    <div class="w-8 h-8 rounded bg-gray-200 text-mystic-purple flex items-center justify-center font-bold">2</div>
-                    <h2 class="text-xl font-bold text-mystic-purple uppercase tracking-wide">The Wolf's Alibi</h2>
-                </div>
-                <p class="text-sm mb-4 text-gray-600">Complete the Big Bad Wolf's testimony. Put the verb in the correct Past Tense.</p>
-
-                <div class="bg-parchment border-2 border-royal-gold p-6 rounded-lg relative font-narrative text-lg leading-relaxed shadow-inner">
-                    <i class="fas fa-quote-left absolute top-2 left-2 text-royal-gold opacity-20 text-4xl"></i>
-                    
-                    <p>
-                        "You have it all wrong! That night, the wind 
-                        <span class="inline-block border-b-2 border-black w-32 text-center text-cyan-700 font-bold bg-white/50">was howling</span> 
-                        <span class="text-xs text-gray-500 block text-center">(howl - Background)</span>
-                        and I was just looking for shelter. 
-                        
-                        <br><br>
-                        
-                        I 
-                        <span class="inline-block border-b-2 border-gray-400 w-32 h-8"></span> 
-                        <span class="text-xs text-gray-500 inline-block text-center mx-2">(walk - Main Action)</span>
-                        up to the straw house because I 
-                        <span class="inline-block border-b-2 border-gray-400 w-32 h-8"></span> 
-                        <span class="text-xs text-gray-500 inline-block text-center mx-2">(smell - Backstory)</span>
-                        something delicious inside.
-                        
-                        <br><br>
-                        
-                        While I 
-                        <span class="inline-block border-b-2 border-gray-400 w-32 h-8"></span> 
-                        <span class="text-xs text-gray-500 inline-block text-center mx-2">(knock - Background)</span>
-                        politely on the door, the pig suddenly started screaming! 
-                        I was shocked! I 
-                        <span class="inline-block border-b-2 border-gray-400 w-32 h-8"></span> 
-                        <span class="text-xs text-gray-500 inline-block text-center mx-2">(not / want - Main Action)</span>
-                        to scare him, but he 
-                        <span class="inline-block border-b-2 border-gray-400 w-32 h-8"></span> 
-                        <span class="text-xs text-gray-500 inline-block text-center mx-2">(lock - Backstory)</span>
-                        the door before I could apologize."
-                    </p>
-                </div>
-            </section>
-
-            <!-- PART 3: CONNECTORS & FLOW -->
-            <section>
-                <div class="flex items-center gap-3 mb-4">
-                    <div class="w-8 h-8 rounded bg-gray-200 text-mystic-purple flex items-center justify-center font-bold">3</div>
-                    <h2 class="text-xl font-bold text-mystic-purple uppercase tracking-wide">Bridge the Gap</h2>
-                </div>
-                <p class="text-sm mb-4 text-gray-600">Good stories need flow. Use the Connector Toolbox to complete the activities.</p>
-
-                <!-- THE CONNECTOR TOOLBOX -->
-                <div class="bg-white p-5 rounded-lg border-2 border-royal-gold mb-8 shadow-sm">
-                    <h3 class="text-center font-fantasy text-mystic-purple mb-4 border-b border-gray-200 pb-2">The Connector Toolbox</h3>
-                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-sm">
-                        <!-- Openers -->
-                        <div class="bg-indigo-50 p-3 rounded border border-indigo-100">
-                            <strong class="block text-indigo-800 mb-2 text-center uppercase text-xs tracking-wider">Start</strong>
-                            <ul class="space-y-1 text-gray-600 text-center font-bold">
-                                <li>Once upon a time</li>
-                                <li>In the beginning</li>
-                            </ul>
-                        </div>
-                        <!-- Action -->
-                        <div class="bg-cyan-50 p-3 rounded border border-cyan-100">
-                            <strong class="block text-cyan-800 mb-2 text-center uppercase text-xs tracking-wider">The Middle</strong>
-                            <ul class="space-y-1 text-gray-600 text-center font-bold">
-                                <li>Suddenly</li>
-                                <li>Unexpectedly</li>
-                                <li>Later</li>
-                                <li>After that</li>
-                                <li>Meanwhile</li>
-                            </ul>
-                        </div>
-                        <!-- Logic -->
-                        <div class="bg-pink-50 p-3 rounded border border-pink-100">
-                            <strong class="block text-pink-800 mb-2 text-center uppercase text-xs tracking-wider">The Twist</strong>
-                            <ul class="space-y-1 text-gray-600 text-center font-bold">
-                                <li>Although</li>
-                                <li>Because</li>
-                            </ul>
-                        </div>
-                        <!-- Closers -->
-                        <div class="bg-amber-50 p-3 rounded border border-amber-100">
-                            <strong class="block text-amber-800 mb-2 text-center uppercase text-xs tracking-wider">The End</strong>
-                            <ul class="space-y-1 text-gray-600 text-center font-bold">
-                                <li>Finally</li>
-                                <li>Eventually</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- ACTIVITY A: SEQUENCE -->
-                <div class="mb-8">
-                    <h4 class="font-bold text-gray-700 mb-3 flex items-center"><i class="fas fa-pen-nib mr-2 text-mystic-purple"></i> A. The Troll's Tale (Fill in the blanks)</h4>
-                    <div class="bg-parchment p-6 rounded shadow-inner border border-gray-300 font-narrative text-lg leading-loose text-justify">
-                        <span class="inline-block border-b-2 border-black w-40 text-center text-gray-400 text-base">In the beginning</span>, 
-                        I was just a lonely Troll living under a peaceful bridge.
-                        
-                        <span class="inline-block border-b-2 border-black w-32 h-8 mx-1"></span>, 
-                        I heard a loud "Trip-Trap" noise above my head.
-                        
-                        <span class="inline-block border-b-2 border-black w-32 h-8 mx-1"></span>, 
-                        I went up to say hello politely.
-                        
-                        <span class="inline-block border-b-2 border-black w-32 h-8 mx-1"></span>, 
-                        the Big Goat headbutted me into the river!
-                        
-                        <span class="inline-block border-b-2 border-black w-32 h-8 mx-1"></span>, 
-                        I gave up and moved to a quiet cave to knit socks.
-                    </div>
-                    <div class="text-xs text-center text-gray-500 mt-2">
-                        <em>Word Bank: Finally • Suddenly • Unexpectedly • After that</em>
-                    </div>
-                </div>
-
-                <!-- ACTIVITY B: LOGIC -->
-                <div>
-                    <h4 class="font-bold text-gray-700 mb-3 flex items-center"><i class="fas fa-link mr-2 text-mystic-purple"></i> B. Connect the Thoughts (Rewrite as one sentence)</h4>
-                    
-                    <!-- Q1 Although -->
-                    <div class="bg-white p-4 rounded shadow-sm border-l-4 border-pink-500 mb-4">
-                        <div class="flex justify-between items-center mb-2">
-                            <span class="bg-pink-100 text-pink-900 px-3 py-1 rounded font-bold text-xs uppercase">Use: Although</span>
-                        </div>
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-2 text-sm text-gray-600">
-                            <div>A: I have very sharp teeth.</div>
-                            <div>B: I only eat pumpkin soup.</div>
-                        </div>
-                        <div class="w-full border-b border-gray-300 h-8"></div>
-                    </div>
-
-                    <!-- Q2 Because -->
-                    <div class="bg-white p-4 rounded shadow-sm border-l-4 border-amber-500">
-                        <div class="flex justify-between items-center mb-2">
-                            <span class="bg-amber-100 text-amber-900 px-3 py-1 rounded font-bold text-xs uppercase">Use: Because</span>
-                        </div>
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-2 text-sm text-gray-600">
-                            <div>A: The prince woke me up from my nap.</div>
-                            <div>B: I was extremely grumpy.</div>
-                        </div>
-                        <div class="w-full border-b border-gray-300 h-8"></div>
-                    </div>
-                </div>
-            </section>
-
-        </div>
-
-        <!-- Answer Key (Upside down) -->
-        <footer class="bg-gray-100 p-4 border-t border-gray-300 mt-4">
-            <div class="transform rotate-180 text-center opacity-50 text-xs hover:opacity-100 hover:rotate-0 transition-all cursor-pointer">
-                <span class="font-bold">TEACHER KEY (Hover to read):</span><br>
-                Part 1: A=Main, B=Background, C=Backstory <br>
-                Part 2: walked, had smelled, was knocking, didn't want, had locked <br>
-                Part 3A: Suddenly, After that, Unexpectedly, Finally/Eventually <br>
-                Part 3B: Although I have sharp teeth, I only eat... | I was grumpy because the prince...
-            </div>
-        </footer>
-
+<body>
+  <a class="skip-link" href="#main">Skip to activities</a>
+  <header class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="eyebrow">A Folk Tale with a Twist</p>
+        <h1>The Storyteller’s Forge</h1>
+        <p class="hero-subtitle">Narrative tenses, story connectors and a twist of your own.</p>
+      </div>
+      <a class="button button-light" href="#print" data-section="print">Print &amp; PDFs</a>
     </div>
-
-    <!-- Print Button -->
-    <div class="fixed bottom-4 right-4 print-hide">
-        <button onclick="window.print()" class="bg-mystic-purple hover:bg-purple-900 text-white font-bold py-3 px-6 rounded-full shadow-lg transition-all flex items-center gap-2">
-            <i class="fas fa-print"></i> Print Prep Sheet
-        </button>
+  </header>
+  <nav class="section-nav" aria-label="Lesson sections">
+    <div class="wrap nav-inner">
+      <a href="#revision" data-section="revision">Revision</a>
+      <a href="#timeline" data-section="timeline">Timeline</a>
+      <a href="#tenses" data-section="tenses">Tense Practice</a>
+      <a href="#connectors" data-section="connectors">Connectors</a>
+      <a href="#game" data-section="game">Team Game</a>
+      <a href="#writing" data-section="writing">Writing</a>
     </div>
-
+  </nav>
+  <main class="wrap main" id="main">
+    <section id="revision" aria-labelledby="revision-title"></section>
+    <section id="timeline" aria-labelledby="timeline-title" hidden></section>
+    <section id="tenses" aria-labelledby="tenses-title" hidden></section>
+    <section id="connectors" aria-labelledby="connectors-title" hidden></section>
+    <section id="game" aria-labelledby="game-title" hidden></section>
+    <section id="writing" aria-labelledby="writing-title" hidden></section>
+    <section id="print" aria-labelledby="print-title" hidden></section>
+    <noscript><p>Enable JavaScript to open the interactive lesson. <a href="assets/Storytellers_Forge_Student_Pack.pdf">Download the Student Pack PDF</a>.</p></noscript>
+  </main>
+  <div id="print-document" hidden></div>
 </body>
 </html>
