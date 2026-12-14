@@ -26,15 +26,15 @@ function printTimeline(scenarios) {
     </div>`)).join("");
 }
 
-function printChoices(questions, start = 0) {
-  return `<ol class="print-choice-list" start="${start + 1}">${questions.map(([question, options]) =>
+function printChoices(questions) {
+  return `<ol class="print-choice-list">${questions.map(([question, options]) =>
     `<li><p>${escapeHtml(question)}</p><div class="print-options">${options.map((option, index) =>
       `<span><b>${letters[index]}.</b> ${escapeHtml(option)}</span>`).join("")}</div></li>`).join("")}</ol>`;
 }
 
-function printWritingTasks(includeModels) {
-  return writingTasks.map(({ title, prompt, model }, index) => printBlock(`${letters[index]}. ${title}`,
-    `<p>${escapeHtml(includeModels ? model : prompt)}</p>`)).join("");
+function printWritingModels() {
+  return writingTasks.map(({ title, model }, index) => printBlock(`${letters[index]}. ${title}`,
+    `<p>${escapeHtml(model)}</p>`)).join("");
 }
 
 function printChecklist() {
@@ -43,7 +43,6 @@ function printChecklist() {
 
 function studentPages() {
   const matchGuide = "Match the bold verb phrases to their jobs. Use A–D once per scene.";
-  const gameGuide = "Circle the option that best completes each sentence. For two blanks, choose the correct pair.";
   return [
     printPage("The Secret of the Lighthouse", `
       <div class="name-line">Name _________________________________ <span>Date ________________</span></div>
@@ -66,15 +65,6 @@ function studentPages() {
     printPage("Connect the Thoughts", `<ol class="print-joins">${joins.map(([word, pair]) =>
       `<li><strong>${word}</strong> · ${escapeHtml(pair)}${printLines(2)}</li>`).join("")}</ol>`,
       "Use the given connector to combine the sentences. If you start with the connector clause, put a comma after it."),
-    printPage("Narrative Tense Challenge · 1–12", `<div class="print-game">
-      ${printChoices(gameCards.slice(0, 6))}${printChoices(gameCards.slice(6, 12), 6)}</div>`, gameGuide),
-    printPage("Narrative Tense Challenge · 13–24", `<div class="print-game">
-      ${printChoices(gameCards.slice(12, 18), 12)}${printChoices(gameCards.slice(18), 18)}</div>`, gameGuide),
-    printPage("A Folk Tale with a Twist", printWritingTasks(false) + `
-      <div class="print-planner">${["Character and setting", "What had already happened?", "What had been going on?", "Twist and ending"].map(prompt =>
-      `<div><b>${prompt}</b>${printLines(2)}</div>`).join("")}</div>
-      <h2 class="draft-title">Draft</h2>${printLines(12)}<h2 class="draft-title">Review</h2>${printChecklist()}`,
-      "Choose A or B. Write 100–140 words. Use all four narrative tenses and a range of connectors."),
   ];
 }
 
@@ -109,7 +99,7 @@ function teacherPages() {
     printPage("Teacher Key · Narrative Tense Challenge", `<div class="key-columns">${[0, 12].map(start =>
       `<ol class="key-list" start="${start + 1}">${gameCards.slice(start, start + 12).map(([, options, correct, , reason]) =>
         `<li><b>${letters[correct]}. ${escapeHtml(options[correct])}</b><br>${reason}</li>`).join("")}</ol>`).join("")}</div>`),
-    printPage("Teacher Key · Writing", printWritingTasks(true) +
+    printPage("Teacher Key · Writing", printWritingModels() +
       printBlock("Review checklist", printChecklist()),
       "Model excerpts for the two tasks. Students can expand them into complete 100–140 word stories."),
   ];

@@ -179,7 +179,7 @@ dialog::backdrop { background: #142d40bb; }
 .print-page > :nth-last-child(2) { margin-bottom: 1em; }
 .print-block { padding: 0 0 .8em; margin: 0 0 .75em; border-bottom: .5pt solid #bac0c3; break-inside: avoid; }
 .print-block:last-of-type { border-bottom: none; }
-.print-block h2, .draft-title { font: 600 14pt/1.2 var(--serif); margin: 0 0 .28em; color: #152f43; }
+.print-block h2 { font: 600 14pt/1.2 var(--serif); margin: 0 0 .28em; color: #152f43; }
 .print-block p { margin: .2em 0; }
 .name-line { display: flex; justify-content: space-between; gap: .6em; margin-bottom: 1em; }
 .print-story-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75em; }
@@ -208,15 +208,10 @@ dialog::backdrop { background: #142d40bb; }
 .print-choice-list p { line-height: 1.38; }
 .print-choice-list > li::marker, .key-list > li::marker { font-weight: 700; }
 .print-options { margin-top: .3em; display: grid; grid-template-columns: 1fr 1fr; column-gap: .7em; font-size: 9.5pt; }
-.print-game, .key-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.35em; }
-.print-game .print-options { grid-template-columns: 1fr; gap: .14em; }
-.print-game .print-choice-list li { margin-bottom: 1.05em; }
+.key-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.35em; }
 .print-toolbox { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5em; margin: 0 0 1.1em; font-size: 9.5pt; }
 .print-toolbox > div { border: .5pt solid #beb9ac; padding: .4em; }
 #print-document .word-bank { font-size: 9pt; padding: .3em .45em; }
-.print-planner { display: grid; grid-template-columns: 1fr 1fr; gap: .65em; margin: .1em 0 1em; font-size: 9.5pt; }
-.print-planner div:has(> b) { border: .5pt solid #bcc2c4; padding: .4em .55em; }
-.draft-title { margin-top: .7em; }
 .print-checklist { margin: .05em 0 .75em; padding: 0; list-style: none; font-size: 9.5pt; }
 .print-checklist li { margin-bottom: .25em; }
 .print-checklist li::before { content: ""; display: inline-block; border: .6pt solid #283a46; width: .68em; height: .68em; margin-right: .5em; }

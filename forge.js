@@ -193,7 +193,7 @@ function renderLesson() {
     ${sectionHeading("print", "Print & PDFs", "Download the A4 student handout and the separate teacher key.")}
     <div class="downloads">
       <article class="activity"><h3>Student Practice Pack</h3>
-        <p>The lighthouse revision, all practice sets, the 24 team-game questions and space to plan and write a folk tale.</p>
+        <p>Eight pages of lighthouse revision, timeline matching, narrative tense practice and story connectors.</p>
         <a class="button button-primary" href="assets/Storytellers_Forge_Student_Pack.pdf" download>Download student PDF</a>
         <a class="button button-plain" href="?print=student">Print preview</a>
       </article>
